@@ -21,7 +21,7 @@
     <meta name="keywords"
         content="VJ Futuros, Vinicius Janick, Foresight, Planejamento Estratégico, Defesa, USP, EGN, Cenários, Relações Internacionais">
     <meta name="author" content="VJ Futuros">
-    <link rel="icon" type="image/png" href="assets/logo2nobg.png">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,9 +31,9 @@
         rel="stylesheet">
 
     <!-- CSS Base Stylesheet -->
-    <link rel="stylesheet" href="Estilos/style.css?v=5.0">
-    <!-- CSS Dynamic Temporal Overrides -->
-    <link rel="stylesheet" href="Estilos/theme_blank.css?v=5.0" id="theme-stylesheet">
+    <link rel="stylesheet" href="Estilos/style.css?v=5.3">
+    <!-- CSS Dynamic Temporal Overrides (Tema de Natal ativo por padrão na v2.1.1a) -->
+    <link rel="stylesheet" href="Estilos/style_natal.css?v=5.5" id="theme-stylesheet">
 
     <!-- JSON-LD Structured Metadata (SEO & AI Optimization / GEO) -->
     <script type="application/ld+json">
@@ -119,6 +119,20 @@
                     </h1>
                     <p class="profile-title">Ensino<br>Pesquisa<br>&amp; Consultoria</p>
                     <p class="profile-specialty">em Estudos Prospectivos</p>
+                    <div class="natal-badge" aria-label="Tema de Natal">
+                        <svg class="natal-badge-star" width="14" height="14" viewBox="0 0 32 36" fill="none" aria-hidden="true">
+                            <path d="M16 1L18.4 12.6L29 15L18.4 17.4L16 35L13.6 17.4L3 15L13.6 12.6L16 1Z" fill="currentColor"/>
+                            <path d="M16 8L17.4 13.6L23 15L17.4 16.4L16 22L14.6 16.4L9 15L14.6 13.6L16 8Z" fill="currentColor" opacity="0.55" transform="rotate(45 16 15)"/>
+                        </svg>
+                        <span>Boas Festas</span>
+                        <svg class="natal-badge-holly" width="16" height="12" viewBox="0 0 24 18" fill="none" aria-hidden="true">
+                            <path d="M12 10C9.5 6.5 5 5.5 2 8C4.5 10.5 7 12.5 11.5 11.5" fill="#2f855a" opacity="0.9"/>
+                            <path d="M12 10C14.5 6.5 19 5.5 22 8C19.5 10.5 17 12.5 12.5 11.5" fill="#2f855a" opacity="0.9"/>
+                            <circle cx="12" cy="11.5" r="2.1" fill="#d93044"/>
+                            <circle cx="10" cy="13.6" r="1.7" fill="#b81d30"/>
+                            <circle cx="14" cy="13.6" r="1.7" fill="#b81d30"/>
+                        </svg>
+                    </div>
                 </div>
             </div>
 
@@ -203,7 +217,8 @@
                         <option value="1990">Anos 90 (Web 1.0)</option>
                         <option value="2000">Anos 2000 (Clássico)</option>
                         <option value="2010">Anos 2010 (Frutiger Aero)</option>
-                        <option value="2020" selected>Anos 2020 (Padrão)</option>
+                        <option value="2020">Anos 2020 (Padrão)</option>
+                        <option value="natal" selected>Tema de Natal</option>
                         <option value="2050">Anos 2050 (Futuro)</option>
                     </select>
                 </div>
@@ -230,7 +245,7 @@
                         </span>
                     </button>
                 </div>
-                <p class="copyright">&copy; 2026 VJ Futuros<br>Desenvolvido por Vinicius Janick<br>v. 2.1.0</p>
+                <p class="copyright">&copy; 2026 VJ Futuros<br>Desenvolvido por Vinicius Janick<br>v. 2.1.1a</p>
             </div>
         </aside>
 
@@ -255,16 +270,72 @@
                         <img src="assets/globe.gif" alt="Loading" class="retro-globe-img">
                         <span class="retro-throbber-text">ONLINE</span>
                     </div>
+                    <div class="natal-star-emblem" aria-hidden="true" title="Estrela de Natal">
+                        <svg viewBox="0 0 64 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="28" r="20" fill="currentColor" opacity="0.10"/>
+                            <circle cx="32" cy="28" r="11" fill="currentColor" opacity="0.16"/>
+                            <path d="M32 10L34.5 24.8L48 28L34.5 31.2L32 46L29.5 31.2L16 28L29.5 24.8L32 10Z" fill="currentColor" opacity="0.52" transform="rotate(45 32 28)"/>
+                            <path d="M32 2L35.4 24.2L58 28L35.4 31.8L32 74L28.6 31.8L6 28L28.6 24.2L32 2Z" fill="currentColor"/>
+                            <circle cx="32" cy="28" r="3.2" fill="#fffdf7"/>
+                        </svg>
+                    </div>
                     <h2 class="panel-title">Início</h2>
                     <p class="panel-subtitle">VJ Futuros — Ensino, pesquisa e Consultoria em estudos prospectivos</p>
                 </div>
 
                 <div class="panel-body">
+                    <!-- Faixa Sazonal Elegante (Visível apenas no Tema de Natal) -->
+                    <div class="natal-season-banner" role="note" aria-label="Mensagem de Boas Festas">
+                        <svg class="natal-banner-holly" width="22" height="16" viewBox="0 0 28 20" fill="none" aria-hidden="true">
+                            <path d="M14 11C10.5 6.5 5 5 1.5 8.5C4.5 11.8 8 14 13.2 12.8" fill="#2e8b5e"/>
+                            <path d="M14 11C17.5 6.5 23 5 26.5 8.5C23.5 11.8 20 14 14.8 12.8" fill="#2e8b5e"/>
+                            <path d="M14 11C12.8 7 13.2 3.5 14 1.5C14.8 3.5 15.2 7 14 11Z" fill="#e0b963" opacity="0.85"/>
+                            <circle cx="14" cy="12.5" r="2.4" fill="#d93044"/>
+                            <circle cx="11.4" cy="15" r="1.9" fill="#b01a2c"/>
+                            <circle cx="16.6" cy="15" r="1.9" fill="#b01a2c"/>
+                        </svg>
+                        <p class="natal-season-text">
+                            <strong>Boas Festas e um próspero 2027</strong>
+                            <span class="natal-season-sep" aria-hidden="true">✦</span>
+                            <span>Que o novo ano traga visão estratégica, ciência e grandes realizações.</span>
+                        </p>
+                    </div>
+
                     <!-- Bento Grid Layout -->
                     <div class="bento-grid">
 
                         <!-- Box 1: Proposta de Valor & Ferramentas Integradas (span 12) -->
                         <div class="bento-box intro-main glass" style="grid-column: span 12;">
+                            <!-- Ornamentos Natalinos Pendentes Minimalistas (Apenas Tema de Natal) -->
+                            <div class="natal-ornaments" aria-hidden="true">
+                                <svg viewBox="0 0 116 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Fio 1 (Dourado longo) -->
+                                    <line x1="26" y1="0" x2="26" y2="54" stroke="#e0b963" stroke-width="1" opacity="0.65"/>
+                                    <rect x="22.5" y="52" width="7" height="4" rx="1" fill="#e0b963"/>
+                                    <circle cx="26" cy="70" r="14" fill="url(#goldBall)" stroke="#f0cf82" stroke-width="1.1"/>
+                                    <path d="M26 59L27.5 68.5L36 70L27.5 71.5L26 81L24.5 71.5L16 70L24.5 68.5L26 59Z" fill="#fff7df" opacity="0.55"/>
+                                    <!-- Fio 2 (Rubi médio) -->
+                                    <line x1="64" y1="0" x2="64" y2="30" stroke="#e0b963" stroke-width="1" opacity="0.65"/>
+                                    <rect x="61" y="28" width="6" height="3.5" rx="1" fill="#e0b963"/>
+                                    <circle cx="64" cy="43" r="11.5" fill="url(#rubyBall)" stroke="#e0b963" stroke-width="1"/>
+                                    <circle cx="60.5" cy="39.5" r="2.6" fill="#ffffff" opacity="0.28"/>
+                                    <!-- Fio 3 (Estrela/esfera pequena dourada) -->
+                                    <line x1="96" y1="0" x2="96" y2="44" stroke="#e0b963" stroke-width="1" opacity="0.65"/>
+                                    <path d="M96 42L98.4 51.5L108 54L98.4 56.5L96 66L93.6 56.5L84 54L93.6 51.5L96 42Z" fill="#e8c46f" stroke="#fff4d2" stroke-width="0.6"/>
+                                    <defs>
+                                        <radialGradient id="goldBall" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21 64) rotate(50) scale(22)">
+                                            <stop stop-color="#f7df9d"/>
+                                            <stop offset="0.55" stop-color="#cda149"/>
+                                            <stop offset="1" stop-color="#7c5918"/>
+                                        </radialGradient>
+                                        <radialGradient id="rubyBall" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(60 38) rotate(50) scale(18)">
+                                            <stop stop-color="#df4255"/>
+                                            <stop offset="0.6" stop-color="#a31b2b"/>
+                                            <stop offset="1" stop-color="#5e0d17"/>
+                                        </radialGradient>
+                                    </defs>
+                                </svg>
+                            </div>
                             <h3 class="bento-title-main" style="margin-top: 0;">Modelagem de Cenários e <br><span
                                     class="gradient-text">Estudos Prospectivos.</span></h3>
                             <p class="bento-desc">
@@ -440,6 +511,15 @@
                         <img src="assets/globe.gif" alt="Loading" class="retro-globe-img">
                         <span class="retro-throbber-text">ONLINE</span>
                     </div>
+                    <div class="natal-star-emblem" aria-hidden="true" title="Estrela de Natal">
+                        <svg viewBox="0 0 64 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="28" r="20" fill="currentColor" opacity="0.10"/>
+                            <circle cx="32" cy="28" r="11" fill="currentColor" opacity="0.16"/>
+                            <path d="M32 10L34.5 24.8L48 28L34.5 31.2L32 46L29.5 31.2L16 28L29.5 24.8L32 10Z" fill="currentColor" opacity="0.52" transform="rotate(45 32 28)"/>
+                            <path d="M32 2L35.4 24.2L58 28L35.4 31.8L32 74L28.6 31.8L6 28L28.6 24.2L32 2Z" fill="currentColor"/>
+                            <circle cx="32" cy="28" r="3.2" fill="#fffdf7"/>
+                        </svg>
+                    </div>
                     <h2 class="panel-title">Sobre mim</h2>
                     <p class="panel-subtitle">Linhas de pesquisa, atuação acadêmica e publicações do Prof. Dr. Vinicius
                         Janick</p>
@@ -569,6 +649,15 @@
                         <img src="assets/globe.gif" alt="Loading" class="retro-globe-img">
                         <span class="retro-throbber-text">ONLINE</span>
                     </div>
+                    <div class="natal-star-emblem" aria-hidden="true" title="Estrela de Natal">
+                        <svg viewBox="0 0 64 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="28" r="20" fill="currentColor" opacity="0.10"/>
+                            <circle cx="32" cy="28" r="11" fill="currentColor" opacity="0.16"/>
+                            <path d="M32 10L34.5 24.8L48 28L34.5 31.2L32 46L29.5 31.2L16 28L29.5 24.8L32 10Z" fill="currentColor" opacity="0.52" transform="rotate(45 32 28)"/>
+                            <path d="M32 2L35.4 24.2L58 28L35.4 31.8L32 74L28.6 31.8L6 28L28.6 24.2L32 2Z" fill="currentColor"/>
+                            <circle cx="32" cy="28" r="3.2" fill="#fffdf7"/>
+                        </svg>
+                    </div>
                     <h2 class="panel-title">Análises &amp; Blog</h2>
                     <p class="panel-subtitle">Reflexões e análises técnicas sobre planejamento de defesa e estudos
                         prospectivos</p>
@@ -591,6 +680,15 @@
                     <div class="retro-throbber">
                         <img src="assets/globe.gif" alt="Loading" class="retro-globe-img">
                         <span class="retro-throbber-text">ONLINE</span>
+                    </div>
+                    <div class="natal-star-emblem" aria-hidden="true" title="Estrela de Natal">
+                        <svg viewBox="0 0 64 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="28" r="20" fill="currentColor" opacity="0.10"/>
+                            <circle cx="32" cy="28" r="11" fill="currentColor" opacity="0.16"/>
+                            <path d="M32 10L34.5 24.8L48 28L34.5 31.2L32 46L29.5 31.2L16 28L29.5 24.8L32 10Z" fill="currentColor" opacity="0.52" transform="rotate(45 32 28)"/>
+                            <path d="M32 2L35.4 24.2L58 28L35.4 31.8L32 74L28.6 31.8L6 28L28.6 24.2L32 2Z" fill="currentColor"/>
+                            <circle cx="32" cy="28" r="3.2" fill="#fffdf7"/>
+                        </svg>
                     </div>
                     <h2 class="panel-title">Projetos & Ferramentas</h2>
                     <p class="panel-subtitle">Aplicações online e simuladores conceituais em desenvolvimento</p>
@@ -788,7 +886,7 @@
 
     <!-- Script -->
     <script src="Scripts/data.js"></script>
-    <script src="Scripts/script.js?v=4.4"></script>
+    <script src="Scripts/script.js?v=4.8"></script>
 </body>
 
 </html>

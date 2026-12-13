@@ -137,7 +137,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- 1.5. Viaje no Tempo (Time Travel Theme Switcher) ---
     const timeSelect = document.getElementById('time-select');
     const themeStylesheet = document.getElementById('theme-stylesheet');
-    let lastValidTime = '2020'; // Keep track of previous valid selection
+    let lastValidTime = 'natal'; // Keep track of previous valid selection (Natal default in v2.1.1a)
 
     if (timeSelect && themeStylesheet) {
         function applyTimeTheme(value, isInitialLoad) {
@@ -161,6 +161,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 newHref = 'Estilos/style_2000.css';
             } else if (value === '2010') {
                 newHref = 'Estilos/style_2010.css';
+            } else if (value === 'natal') {
+                newHref = 'Estilos/style_natal.css';
             }
 
             const finalHref = newHref + '?v=' + Date.now();
@@ -214,7 +216,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         // Sync theme on load in case the browser restored a non-default select value
-        if (timeSelect.value !== '2020') {
+        if (timeSelect.value !== 'natal') {
             applyTimeTheme(timeSelect.value, true);
         }
     }

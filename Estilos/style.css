@@ -208,6 +208,13 @@ button {
     z-index: 100;
     flex-shrink: 0;
     transition: transform var(--transition);
+    overflow-y: auto;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE/Edge */
+}
+
+.sidebar::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, etc. */
 }
 
 .sidebar-header {
@@ -1721,6 +1728,13 @@ body.light-theme .data-table th {
         gap: 20px;
     }
 
+    /* Permite rolagem do viewport global para ocultar a barra de endereços no mobile */
+    html, body {
+        height: auto !important;
+        overflow-x: hidden !important;
+        overflow-y: auto !important;
+    }
+
     /* Hide desktop sidebar, show mobile header bar */
     .mobile-header {
         display: flex;
@@ -1746,7 +1760,8 @@ body.light-theme .data-table th {
     
     .main-content {
         padding: 84px 20px 24px 20px; /* 60px height of header + 24px top padding */
-        overflow-y: auto;
+        height: auto !important;
+        overflow-y: visible !important;
     }
     
     .profile-info {
@@ -2437,4 +2452,13 @@ body.light-theme .row-item-cover-img {
         padding: 32px 24px;
     }
 }
+
+/* Elementos exclusivos do Tema de Natal (ocultos por padrão nas demais épocas) */
+.natal-badge,
+.natal-star-emblem,
+.natal-season-banner,
+.natal-ornaments {
+    display: none;
+}
+
 

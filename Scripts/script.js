@@ -137,7 +137,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- 1.5. Viaje no Tempo (Time Travel Theme Switcher) ---
     const timeSelect = document.getElementById('time-select');
     const themeStylesheet = document.getElementById('theme-stylesheet');
-    let lastValidTime = 'natal'; // Keep track of previous valid selection (Natal default in v2.1.1a)
+    let lastValidTime = 'natal'; // Keep track of previous valid selection (Natal default in v2.1.2)
 
     if (timeSelect && themeStylesheet) {
         function applyTimeTheme(value, isInitialLoad) {

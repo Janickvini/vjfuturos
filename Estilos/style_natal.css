@@ -190,7 +190,7 @@ body::before {
 }
 
 .sidebar-menu {
-    margin: 14px 0 !important;
+    margin: 14px 0 20px 0 !important;
     gap: 6px !important;
 }
 
